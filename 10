@@ -8,8 +8,28 @@ int main() {
 
 	int a = rand() % 10;
 	
-	cout << "начать игру" << endl << "выйти из игры";
+	cout << "[1] начать игру" << endl << "[2] выйти из игры" << endl;
+	int menu;
+	int num1;
+	int num2;
+	int hp = 5;
+	cin >> menu;
 
+	switch (menu) {
+		//игра
+		case 1 {
+			while () {
+				
+
+
+			}
+
+		}
+		//выход
+		case 2{
+			return 0
+		}
+	}
 
 
 	return 0;
