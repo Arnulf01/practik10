@@ -1,0 +1,16 @@
+#include <iostream>
+#include <ctime>
+
+int main() {
+	srand(time(NULL));
+	setlocale(LC_ALL, "RU");
+	using namespace std;
+
+	int a = rand() % 10;
+	
+	cout << "начать игру" << endl << "выйти из игры";
+
+
+
+	return 0;
+}
