@@ -6,29 +6,55 @@ int main() {
 	setlocale(LC_ALL, "RU");
 	using namespace std;
 
-	int a = rand() % 10;
-	
+	int menu; //menu
+	int num1 = rand() % 10; //угадываемое число
+	int num2; //число пользователя
+	int att = 5; //попытки
+	int num3 = 0; //счетчик
+
 	cout << "[1] начать игру" << endl << "[2] выйти из игры" << endl;
-	int menu;
-	int num1;
-	int num2;
-	int hp = 5;
+	
 	cin >> menu;
 
 	switch (menu) {
 		//игра
-		case 1 {
-			while () {
-				
+	case 1: {
+		while (num3 != 3 and att != 0) {
+				cout << "угаданые числа[" << num3 << " из 3]" << endl << "попыток: " << att << endl << "угадайте число: ";
+				cin >> num2;
 
-
+				if (num2 < 0 or num2 >= 10) {
+					cout << "такого числа не может быть" << endl;
+				}
+				else {
+					if (num2 == num1) {
+						cout << "вы угадали число" << endl;
+						num3++;
+						att = 5;
+						num1 = rand() % 10;
+					}
+					else if (num2 != num1) {
+						cout << "вы не угадали число" << endl;
+						att--;
+					}
+			
+				}
 			}
 
+		if (num3 == 3) {
+			cout << "вы победили";
+		}
+		else if (num3 != 3) {
+			cout << "вы проиграли";
+		}
 		}
 		//выход
-		case 2{
-			return 0
+	case 2: {
+		return 0;
 		}
+	default: {
+		return 0;
+		  }
 	}
 
 
